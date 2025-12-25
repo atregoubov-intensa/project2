@@ -1,6 +1,6 @@
-Project plan:
+Project plan
 1) Initialize repository
 2) Define requirements
-3) Impement core features
+3) Implement core features
 4) Testing
 5) Documentation
